@@ -56,4 +56,3 @@
     <p align="center">
         <strong>!invite</strong> | Invite links for the bot
     </p>
-os wiki!

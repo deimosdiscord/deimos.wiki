@@ -1,1 +1,1 @@
-&copy; <script>document.write(new Date().getFullYear());</script> ItsAphelion | Deimos  
+&copy; ItsAphelion | Deimos  
